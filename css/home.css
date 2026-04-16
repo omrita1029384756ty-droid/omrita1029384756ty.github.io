@@ -1,0 +1,57 @@
+li a:hover{
+   background: #123b92; 
+height: 30px;
+}
+.parent{
+    display: flex;
+   
+    gap: 50px;
+    justify-content: center;
+}
+.box{
+    background-color:#01022b;
+    width: 300px;
+    height: 300px;
+    padding: 10px;
+}
+@media (max-width:600px)
+{
+.parent{
+    flex-direction: column;
+}
+.box{
+    width: 100vh;
+    padding:10px;
+}
+}
+@media (min-width:601px)and (max-width:1500px)
+{
+.parent{
+    flex-wrap: wrap;
+}
+.box{
+    width: 50vh;
+}
+
+}*{
+    color: white;
+}
+body{
+ background-color: #090a63;   
+}
+header{
+    background-color:#01022b;
+
+display :flex;
+justify-content: space-between;
+padding: 10px;
+
+}
+.link{
+    width:50%;
+display: flex;
+justify-content: space-between;
+padding: 10px;
+margen: 10px;
+list-style: none;
+}

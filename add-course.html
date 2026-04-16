@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+<link rel="stylesheet" href="css/add-course.css">
+
+</head>
+<body>
+    <header>
+        
+            <h1 class="name"> web courses</h1>
+            <ul class="link">
+                <li><a href="Home.html">HOME </a></li>
+                <li><a href="my-course.html"> My course</a></li>
+                <li><a href="add-course.html">Add Course</a></li>
+                <li><a href="contact-us.html">Countact Us</a></li>
+        
+        </nav>
+    </header>
+    <br>
+    <main class="parent">
+        <form method="post">
+            <fieldset>
+            <h1>Add coures</h1>
+                <label for="courses">course name : </label>
+                <br>
+                <input required list="course"name="course" id="courses">
+                <datalist id="course" >
+                <option value="c++ ">c++ </option>
+                <option value="html"> html</option>
+                <option  value=" css" > css</option>
+                <option value="java">java </option>
+                <option value="python">python</option>
+                </datalist>
+                <br><br>
+                <label for="instructor"> instructor : </label>
+                <br>
+                <input required type="text" id="instructor">
+                <br><br>
+                <label for="credit"> credit hour : </label>
+                <br>
+                <input required type="text" id="credit">
+                <br><br>
+                <label for="text"> any note </label>
+                <br>
+                <textarea id="text" cols="30" rows="10"></textarea>
+                <br><br>
+                
+                    <input class="buttom" type="submit" value="submit">
+                
+                
+            </fieldset>
+        </form>
+    </main>
+</body>
+</html>

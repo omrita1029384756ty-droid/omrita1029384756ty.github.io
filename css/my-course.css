@@ -1,0 +1,37 @@
+li a:hover{
+    background: #123b92; 
+ height: 30px;
+ }
+ 
+ 
+ *{
+     color: white;
+ }
+ body{
+  background-color: #090a63;   
+ }
+ header{
+     background-color:#01022b;
+ 
+ display :flex;
+ justify-content: space-between;
+ padding: 10px;
+ 
+ }
+ .link{
+     width:50%;
+ display: flex;
+ justify-content: space-between;
+ padding: 10px;
+ margen: 10px;
+ list-style: none;
+ }
+ table,th,td,tr{
+     border-color:  #01022b ;
+     border-width:5px;
+     border-style: solid;
+     padding: 30px;
+    
+     margin: auto;
+     border-collapse: collapse;
+ }

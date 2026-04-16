@@ -1,0 +1,53 @@
+li a:hover{
+    background: #123b92; 
+ height: 30px;
+ }
+ 
+ 
+ *{
+     color: white;
+ }
+ body{
+  background-color: #090a63;   
+ }
+ header{
+     background-color:#01022b;
+ 
+ display :flex;
+ justify-content: space-between;
+ padding: 10px;
+
+ 
+ }
+ .link{
+     width:50%;
+ display: flex;
+ justify-content: space-between;
+ padding: 10px;
+ margen: 10px;
+ list-style: none;
+ }
+ input,textarea{
+     background-color: #01022b;
+     width: 50vh;
+     height: 5vh;
+ }
+ fieldset{
+
+    background-color: #070842;
+     height: 70vh;
+
+   }
+   label{
+
+font-size: 4vh;
+   }
+    .buttom{
+    background-color: #071291;
+    margin: auto;
+    font-size: 2vh;
+   }
+
+
+
+ 
